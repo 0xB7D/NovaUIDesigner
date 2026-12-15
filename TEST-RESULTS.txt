@@ -1,0 +1,85 @@
+NovaUI Designer v0.7.3 verification: GCC C++20 with bundled NovaUI and ImGui, assertions enabled.
+12/12 headless test programs passed.
+The editor core tests include actual mouse selection of the editor theme, preference reload, invalid preference fallback, all seven presets in four modes, DPI preservation and unchanged generated project and main.cpp.
+Native Windows and Linux platform executables were not built or run here; CMake and native platform SDKs are unavailable in this environment, so direct GCC builds were used.
+
+PASS: v2 navigation-only migration with optional Enable pages
+PASS: nested page model, ownership, reorder, reparent, duplicate, delete, cyclic input rejection and v3 round trip
+Widget: Label OK (normal and blank labels)
+Widget: Button OK (normal and blank labels)
+Widget: Text input OK (normal and blank labels)
+Widget: Checkbox OK (normal and blank labels)
+Widget: Slider OK (normal and blank labels)
+Widget: Toggle OK (normal and blank labels)
+Widget: Icon button OK (normal and blank labels)
+Widget: Icon image OK (normal and blank labels)
+Widget: Image button OK (normal and blank labels)
+Widget: Progress bar OK (normal and blank labels)
+Widget: Range slider OK (normal and blank labels)
+Widget: Knob OK (normal and blank labels)
+Widget: Vertical slider OK (normal and blank labels)
+Widget: Segmented OK (normal and blank labels)
+Widget: Radio group OK (normal and blank labels)
+Widget: Radio button OK (normal and blank labels)
+Widget: Search dropdown OK (normal and blank labels)
+Widget: Multi-select OK (normal and blank labels)
+Widget: Color picker OK (normal and blank labels)
+Widget: Float stepper OK (normal and blank labels)
+Widget: Integer stepper OK (normal and blank labels)
+Widget: Tabs OK (normal and blank labels)
+Widget: Animated tabs OK (normal and blank labels)
+Widget: Sidebar OK (normal and blank labels)
+Widget: Badge OK (normal and blank labels)
+Widget: Loading indicator OK (normal and blank labels)
+Widget: Mini graph OK (normal and blank labels)
+Widget: Chart OK (normal and blank labels)
+Widget: Breadcrumbs OK (normal and blank labels)
+Widget: Status bar OK (normal and blank labels)
+Widget: Tag input OK (normal and blank labels)
+Widget: Date picker OK (normal and blank labels)
+Widget: Time picker OK (normal and blank labels)
+Widget: Pagination OK (normal and blank labels)
+Widget: Rating OK (normal and blank labels)
+Widget: Skeleton OK (normal and blank labels)
+Widget: Scrollbar OK (normal and blank labels)
+Widget: Tree leaf OK (normal and blank labels)
+Widget: Tree node OK (normal and blank labels)
+Widget: Accordion OK (normal and blank labels)
+Widget: Card OK (normal and blank labels)
+Widget: Collapsible card OK (normal and blank labels)
+Widget: Split panel OK (normal and blank labels)
+Widget: Data table OK (normal and blank labels)
+Widget: List view OK (normal and blank labels)
+Widget: Image gallery OK (normal and blank labels)
+Widget: Editable list OK (normal and blank labels)
+Widget: File drop zone OK (normal and blank labels)
+Widget: Floating action OK (normal and blank labels)
+Widget: Confirmation dialog OK (normal and blank labels)
+Widget: Command palette OK (normal and blank labels)
+Widget: Separator OK (normal and blank labels)
+Widget: Title bar OK (normal and blank labels)
+Widget: Columns OK (normal and blank labels)
+Widget: Context menu OK (normal and blank labels)
+PASS: editor tab switching, page-local palette drop, focused page editing and preview navigation
+PASS: group align/distribute, bounded movement, transactional history and recursive clipboard
+PASS: actual multi-selection, group drag, marquee, keyboard undo/redo and clipboard, zoom and pan
+PASS: fixed-size single preview ignores resize drag
+PASS: anchors, docks, automatic sizes, row/column/grid layout, nested page reflow, v4 save/load and live preview resize
+PASS: Open toolbar displays browser, double-click loads project, invalid files preserve current project
+PASS: named members, unique/invalid names, v5 round trip, v4 migration and preview click/change/submit log
+PASS: custom window title bar, v7 round trip, v5/v6 and older project migration, Preview close action and Design zoom
+PASS: native starter code, relative header include, combined export, main overwrite protection and path collision rejection
+PASS: project windows, independent undo, duplicate/delete, migration, save/load, per-window preview state, simultaneous interactive preview, independent resize policies and close isolation
+PASS: all seven editor themes, separate persistent preferences, preserved DPI and animation settings, four rendered modes, unchanged project and export
+PASS: model, serialization, invalid load, stable ids, code output and all three rendered modes
+PASS: full catalog exported header compiles, links and renders
+PASS: exported login input and button click state
+PASS: native exported tab clicks, hidden page event isolation, nested navigation, and retained independent state
+PASS: full catalog exported header compiles, links and renders
+PASS: exported login input and button click state
+PASS: exported responsive layout follows host resize, nested widget geometry, retained input and clicks
+PASS: named generated state, real click/change/submit/tab events, shared handlers, disabled and unbound callbacks
+PASS: generated fixed-size custom title bar, centered title configuration, hidden maximize, real Close and Minimize actions
+PASS: combined exported header, independent resize policies and window state, initially hidden settings, cross-window callback, close and reopen
+PASS: generated main.cpp compiled, linked and ran the real NovaUI application frame with exported options
+PASS: generated main.cpp compiled, linked and ran the real NovaUI application frame with exported options

@@ -1,0 +1,6 @@
+NOVA-DESIGN 1
+368 112 "Nova Login"
+3
+9 1 16 64 160 34 0 1 50 "Login" ""
+10 1 192 64 160 34 0 1 50 "Register" ""
+11 2 16 16 336 34 0 1 50 "Username" ""

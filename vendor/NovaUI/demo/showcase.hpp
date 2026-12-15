@@ -1,0 +1,71 @@
+#pragma once
+#include "nova/extras.hpp"
+
+struct Showcase
+{
+    Nova::Theme Theme;
+    Nova::TitleBarConfig Title;
+    Nova::TabOrientation Orientation = Nova::TabOrientation::Horizontal;
+    float Volume = 65.0f;
+    float Speed = 1.5f;
+    float Opacity = .85f;
+    bool Enabled = true;
+    bool Automatic = false;
+    bool Smooth = true;
+    bool UseIcon = true;
+    char Username[128] = "Guest";
+    char Search[128] = "";
+    char Description[512] = "";
+    char Password[128] = "";
+    int Selected = 0;
+    int Saves = 0;
+    bool RequestThemeApply = false;
+    bool RequestStartupReplay = false;
+
+    static constexpr int PageCount = 12;
+    Nova::DropdownState Dropdown, MultiSearch;
+    Nova::Confirmation Confirm;
+    int Choice = 0, Segment = 1;
+    bool Layers[4] = {true, true, false, false};
+    bool Check = true, Expanded = true;
+    float Low = 25, High = 75, Gain = 65.f, Level = .45f;
+    bool FxGlow = true, FxGradient = true, FxPulse = true, FxShadow = true, FxDash = true;
+    Nova::Animation::Timeline Clock{3.0, Nova::Animation::Loop::PingPong};
+    Nova::Animation::Track<float> Motion{0.0f};
+    Nova::ConsoleView ConsoleView;
+    bool Logged = false;
+    ImGuiKey DemoKey = ImGuiKey_F8;
+    float SplitRatio = .34f;
+    bool TreeWorkspace = true, TreeAssets = true;
+    int TreeSelected = 0, AccordionActive = 0;
+    Nova::ListViewState ResourceSort{0,false};
+    std::string ResourceSelected="atlas", ResourceAction;
+    int SampleCount = 16;
+    float Intensity = .75f;
+    bool Preview = true, LoopPreview = false;
+    int ChartMode = 0;
+    Nova::CommandPaletteState Palette;
+    Nova::FileDropQueue Drops;
+    std::vector<std::string> DroppedFiles;
+    int CrumbDepth = 3;
+    int ExportMode = 1;
+    Nova::TagInputState TagDraft;
+    std::vector<std::string> Tags{"Design","Native","Preview"};
+    Nova::CivilDate ExportDate{2026,12,14};
+    Nova::DatePickerState Calendar{true,0,0};
+    Nova::CivilTime ExportTime{14,30};
+    int GallerySelection = 1, GalleryPage = 0, Stars = 4;
+    Nova::EditableListState AssetList;
+    std::vector<std::string> Assets{"Render pass","Lighting setup","Export preset"};
+    bool LoadingPreview = true;
+    float ScrollRequest = -1;
+    int AddedAssets = 0;
+    bool IconSound = true, IconDark = true, IconPreview = false, IconTextureToggle = true;
+    bool ImageSelected = false;
+    int ImageRect = -1;
+    std::string IconAction = "Ready";
+    void InitializeImagePreview();
+    Nova::Icon PreviewImage() const;
+    Showcase();
+    Nova::TitleBarResult Draw(ImVec2 clientSize, bool maximized);
+};
